@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "playerstate",
+	"version": "1.2.2",
+	"name": "PlayerState",
+	"description": "Shows your current player state on the screen",
+	"authors": [
+		"ReflexMaster"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All Rights Reserved",
+	"icon": "assets/playerstate/Modimage.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"playerstate.modid.client.PlayerStateClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
