@@ -1,9 +1,9 @@
 # PlayerState
 
-## Setup
+## What PlayerState is
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+PlayerState was a mod I developed since I started using 0% FOV Effects, since you can't tell the difference if you are sprinting or regular walking. I solved this problem by making the mod display the text. Later I added more states, and this became a utility mod. Now you can download it and use it
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+All Rights Reserved
